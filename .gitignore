@@ -1,0 +1,25 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS volume metadata
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# macOS Finder / Time Machine
+Icon?
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.TemporaryItems
+
+# Editor / misc
+*.swp
+*.swo
+*~
+
+
